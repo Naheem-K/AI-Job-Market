@@ -43,6 +43,16 @@ The analysis uses Python (Pandas, Matplotlib, Seaborn) to perform data cleaning,
 
 - Overall AI job distribution (pie chart)
 
+# 📊 Sample Visuals
+
+- Top Industries Hiring for AI Jobs
+
+- Most Demanded Job Roles
+
+- Salary Trends by Experience Level
+
+- Companies Hiring by Category
+
 # 📚 Future Work
 
 - Add predictive modeling for salary estimation
